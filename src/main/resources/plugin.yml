@@ -1,0 +1,16 @@
+name: MyCore
+version: '1.0'
+main: me.mycore.MyCore
+api-version: '1.21'
+commands:
+  bal: { description: Check your balance }
+  pay: { description: Pay a player, usage: /pay <player> <amount> }
+  baltop: { description: Richest players }
+  shop: { description: Open the shop }
+  sell: { description: Sell items }
+  sethome: { description: Set your home }
+  home: { description: Go home }
+  setspawn: { description: Set spawn, permission: mycore.admin }
+  spawn: { description: Go to spawn }
+permissions:
+  mycore.admin: { default: op }

@@ -1,0 +1,9 @@
+starting-balance: 100
+# Price per item. Keep sell lower than buy, or players can farm infinite money.
+shop:
+  OAK_LOG: { buy: 10, sell: 3 }
+  COBBLESTONE: { buy: 4, sell: 1 }
+  BREAD: { buy: 15, sell: 4 }
+  IRON_INGOT: { buy: 60, sell: 20 }
+  DIAMOND: { buy: 500, sell: 150 }
+  BONE: { buy: 20, sell: 6 }
